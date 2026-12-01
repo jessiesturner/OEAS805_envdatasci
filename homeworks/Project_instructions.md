@@ -20,6 +20,6 @@ Evaluations are due as completed checklists (graded on completion only) on Novem
 
 Then we will incorporate feedback and do the presentations on Thursday December 3rd, Tuesday December 8th, and Thursday December 10th.
 
-Final projects are due on Canvas on December 7th by 11:59 PM. 
+Final projects are due on Canvas on December 10th by 11:59 PM. 
 
 
